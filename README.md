@@ -1,6 +1,6 @@
 # FIFO IPC Server
 
-[![CI](https://github.com/YOUR-USERNAME/fifo-ipc-server/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/fifo-ipc-server/actions/workflows/ci.yml)
+[![CI](https://github.com/arshadalikhokhar05-sketch/fifo-ipc-server/actions/workflows/ci.yml/badge.svg)](https://github.com/arshadalikhokhar05-sketch/fifo-ipc-server/actions/workflows/ci.yml)
 ![Language](https://img.shields.io/badge/language-C11-blue)
 ![Platform](https://img.shields.io/badge/platform-Linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
@@ -24,12 +24,18 @@ on which the server sends back its reply, so answers can never be mixed up betwe
 | **Observability** | Timestamped activity log (stdout and optional `-l file`), live `STATS` and `WHO` |
 | **Quality** | 56-check integration test suite, builds warning-free with `-Wall -Wextra -Wpedantic -Wconversion`, also tested under AddressSanitizer/UBSan, GitHub Actions CI |
 
+## Demo
+
+![Server and three clients (C101, C102, C103) running in separate terminals, with the 56-check test suite passing](docs/images/final-output.png)
+
+*One server and three clients in separate terminals on Parrot OS. Each client gets only its own replies, and `make test` reports 56 passed, 0 failed.*
+
 ## Quick start
 
 Requirements: Linux, `gcc` (or `clang`), `make`.
 
 ```sh
-git clone https://github.com/YOUR-USERNAME/fifo-ipc-server.git
+git clone https://github.com/arshadalikhokhar05-sketch/fifo-ipc-server.git
 cd fifo-ipc-server
 make                 # builds build/server and build/client
 ```
@@ -170,6 +176,7 @@ the "no server" case. See [docs/TESTING.md](docs/TESTING.md) for the test-to-req
 ├── tests/run_tests.sh      integration test suite
 ├── tests/send_raw.c        helper that sends hand-crafted (hostile) requests
 ├── docs/                   architecture, testing, project report, presentation guide
+│   └── images/             screenshots used in this README
 ├── .github/workflows/      CI (build + tests, GCC and Clang, sanitizers)
 ├── Makefile
 └── LICENSE
