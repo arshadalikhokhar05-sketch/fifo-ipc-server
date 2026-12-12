@@ -1,7 +1,7 @@
 # Client–Server Communication Using Named Pipes (FIFOs)
 
 **Course:** Operating Systems  **Project type:** Semester project  **Platform:** Linux (developed on Parrot OS)
-**Language:** C11  **Author:** Mik
+**Language:** C11  **Author:** YOUR REAL NAME
 
 ---
 
